@@ -1,0 +1,210 @@
+
+pose_66062_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 2, 774
+  size: 1096, 1053
+  orig: 1096, 1053
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 774, 1937
+  size: 152, 61
+  orig: 152, 61
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 1236, 1937
+  size: 152, 61
+  orig: 152, 61
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 162, 1951
+  size: 146, 47
+  orig: 146, 47
+  offset: 0, 0
+  index: -1
+Eye12
+  rotate: false
+  xy: 1852, 1931
+  size: 146, 67
+  orig: 146, 67
+  offset: 0, 0
+  index: -1
+Eye13
+  rotate: false
+  xy: 310, 1942
+  size: 154, 56
+  orig: 154, 56
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 928, 1937
+  size: 152, 61
+  orig: 152, 61
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 18, 1951
+  size: 142, 47
+  orig: 142, 47
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1390, 1935
+  size: 152, 63
+  orig: 152, 63
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 1544, 1935
+  size: 152, 63
+  orig: 152, 63
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 1698, 1935
+  size: 152, 63
+  orig: 152, 63
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 466, 1940
+  size: 152, 58
+  orig: 152, 58
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 1082, 1937
+  size: 152, 61
+  orig: 152, 61
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 620, 1940
+  size: 152, 58
+  orig: 152, 58
+  offset: 0, 0
+  index: -1
+Eyebrow1
+  rotate: false
+  xy: 1254, 1824
+  size: 137, 109
+  orig: 137, 109
+  offset: 0, 0
+  index: -1
+Eyebrow10
+  rotate: false
+  xy: 2, 1848
+  size: 137, 101
+  orig: 137, 101
+  offset: 0, 0
+  index: -1
+Eyebrow11
+  rotate: false
+  xy: 1533, 1791
+  size: 140, 142
+  orig: 140, 142
+  offset: 0, 0
+  index: -1
+Eyebrow12
+  rotate: false
+  xy: 697, 1830
+  size: 137, 105
+  orig: 137, 105
+  offset: 0, 0
+  index: -1
+Eyebrow2
+  rotate: false
+  xy: 141, 1847
+  size: 137, 102
+  orig: 137, 102
+  offset: 0, 0
+  index: -1
+Eyebrow3
+  rotate: false
+  xy: 280, 1835
+  size: 137, 105
+  orig: 137, 105
+  offset: 0, 0
+  index: -1
+Eyebrow4
+  rotate: false
+  xy: 1115, 1827
+  size: 137, 108
+  orig: 137, 108
+  offset: 0, 0
+  index: -1
+Eyebrow5
+  rotate: false
+  xy: 836, 1829
+  size: 137, 106
+  orig: 137, 106
+  offset: 0, 0
+  index: -1
+Eyebrow6
+  rotate: false
+  xy: 419, 1833
+  size: 137, 105
+  orig: 137, 105
+  offset: 0, 0
+  index: -1
+Eyebrow7
+  rotate: false
+  xy: 558, 1833
+  size: 137, 105
+  orig: 137, 105
+  offset: 0, 0
+  index: -1
+Eyebrow8
+  rotate: false
+  xy: 975, 1829
+  size: 138, 106
+  orig: 138, 106
+  offset: 0, 0
+  index: -1
+Eyebrow9
+  rotate: false
+  xy: 1393, 1824
+  size: 138, 109
+  orig: 138, 109
+  offset: 0, 0
+  index: -1
+Nose
+  rotate: false
+  xy: 2, 1977
+  size: 14, 21
+  orig: 14, 21
+  offset: 0, 0
+  index: -1
+
+pose_66062_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 2, 336
+  size: 1655, 1321
+  orig: 1655, 1321
+  offset: 0, 0
+  index: -1

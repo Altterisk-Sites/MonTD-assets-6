@@ -1,0 +1,182 @@
+
+pose_66057_0.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Body
+  rotate: false
+  xy: 4, 145
+  size: 1988, 1847
+  orig: 1988, 1847
+  offset: 0, 0
+  index: -1
+Eye1
+  rotate: false
+  xy: 1382, 19
+  size: 137, 58
+  orig: 137, 58
+  offset: 0, 0
+  index: -1
+Eye5
+  rotate: false
+  xy: 1382, 19
+  size: 137, 58
+  orig: 137, 58
+  offset: 0, 0
+  index: -1
+Eye11
+  rotate: false
+  xy: 1795, 44
+  size: 124, 40
+  orig: 124, 40
+  offset: 0, 0
+  index: -1
+Eye2
+  rotate: false
+  xy: 1523, 85
+  size: 138, 56
+  orig: 138, 56
+  offset: 0, 0
+  index: -1
+Eye10
+  rotate: false
+  xy: 1523, 85
+  size: 138, 56
+  orig: 138, 56
+  offset: 0, 0
+  index: -1
+Eye4
+  rotate: false
+  xy: 1523, 85
+  size: 138, 56
+  orig: 138, 56
+  offset: 0, 0
+  index: -1
+Eye8
+  rotate: false
+  xy: 1523, 85
+  size: 138, 56
+  orig: 138, 56
+  offset: 0, 0
+  index: -1
+Eye3
+  rotate: false
+  xy: 1665, 41
+  size: 126, 43
+  orig: 126, 43
+  offset: 0, 0
+  index: -1
+Eye6
+  rotate: false
+  xy: 1382, 81
+  size: 137, 60
+  orig: 137, 60
+  offset: 0, 0
+  index: -1
+Eye7
+  rotate: false
+  xy: 1665, 88
+  size: 137, 53
+  orig: 137, 53
+  offset: 0, 0
+  index: -1
+Eye9
+  rotate: false
+  xy: 1523, 28
+  size: 138, 53
+  orig: 138, 53
+  offset: 0, 0
+  index: -1
+Mouth1
+  rotate: false
+  xy: 693, 24
+  size: 133, 117
+  orig: 133, 118
+  offset: 0, 1
+  index: -1
+Mouth10
+  rotate: false
+  xy: 1243, 30
+  size: 135, 111
+  orig: 135, 112
+  offset: 0, 1
+  index: -1
+Mouth2
+  rotate: false
+  xy: 145, 19
+  size: 133, 122
+  orig: 133, 123
+  offset: 0, 1
+  index: -1
+Mouth3
+  rotate: false
+  xy: 830, 24
+  size: 133, 117
+  orig: 133, 118
+  offset: 0, 1
+  index: -1
+Mouth4
+  rotate: false
+  xy: 282, 20
+  size: 132, 121
+  orig: 132, 122
+  offset: 0, 1
+  index: -1
+Mouth5
+  rotate: false
+  xy: 967, 24
+  size: 133, 117
+  orig: 133, 118
+  offset: 0, 1
+  index: -1
+Mouth6
+  rotate: false
+  xy: 4, 13
+  size: 137, 128
+  orig: 137, 129
+  offset: 0, 1
+  index: -1
+Mouth7
+  rotate: false
+  xy: 418, 21
+  size: 133, 120
+  orig: 133, 121
+  offset: 0, 1
+  index: -1
+Mouth8
+  rotate: false
+  xy: 555, 24
+  size: 134, 117
+  orig: 135, 118
+  offset: 1, 1
+  index: -1
+Mouth9
+  rotate: false
+  xy: 1104, 29
+  size: 135, 112
+  orig: 135, 113
+  offset: 0, 1
+  index: -1
+Nose
+  rotate: false
+  xy: 1665, 21
+  size: 19, 16
+  orig: 19, 16
+  offset: 0, 0
+  index: -1
+
+pose_66057_02.png
+pma: true
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG
+  rotate: false
+  xy: 4, 41
+  size: 1211, 1174
+  orig: 1211, 1175
+  offset: 0, 0
+  index: -1
