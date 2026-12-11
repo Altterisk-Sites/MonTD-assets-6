@@ -1,5 +1,5 @@
 
-pose_66044_0.png
+pose_66044_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -335,7 +335,7 @@ whistle
   offset: 0, 0
   index: -1
 
-pose_66044_02.png
+pose_66044_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888

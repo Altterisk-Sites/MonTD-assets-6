@@ -1,5 +1,5 @@
 
-pose_60055_0.png
+pose_60055_0_R18.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -7,7 +7,7 @@ filter: Linear,Linear
 repeat: none
 BG
   rotate: false
-  xy: 327, 810
+  xy: 2, 447
   size: 1093, 1073
   orig: 1093, 1073
   offset: 0, 0
@@ -257,8 +257,22 @@ Sweat6
   orig: 11, 17
   offset: 0, 0
   index: -1
+breast2
+  rotate: false
+  xy: 327, 1579
+  size: 516, 310
+  orig: 516, 310
+  offset: 0, 0
+  index: -1
+breast3
+  rotate: false
+  xy: 845, 1522
+  size: 675, 358
+  orig: 675, 358
+  offset: 0, 0
+  index: -1
 
-pose_60055_02.png
+pose_60055_0_R182.png
 pma: true
 size: 2048,2048
 format: RGBA8888

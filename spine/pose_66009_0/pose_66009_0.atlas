@@ -1,5 +1,5 @@
 
-pose_66009_0.png
+pose_77002_0.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -251,7 +251,7 @@ Nose
   offset: 0, 0
   index: -1
 
-pose_66009_02.png
+pose_77002_02.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -265,7 +265,7 @@ BG
   offset: 0, 0
   index: -1
 
-pose_66009_03.png
+pose_77002_03.png
 pma: true
 size: 2048,2048
 format: RGBA8888
@@ -274,7 +274,7 @@ repeat: none
 Body
   rotate: false
   xy: 2, 2
-  size: 1582, 2032
-  orig: 1582, 2032
+  size: 1663, 2032
+  orig: 1663, 2032
   offset: 0, 0
   index: -1
